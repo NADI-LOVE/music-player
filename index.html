@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Music Visualizer</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+    <h1 class="main-title">
+        🎵 Music Visualizer Studio 🎵
+    </h1>
+
+    <div class="background-blur"></div>
+
+    <div class="player">
+
+        <div class="top-section">
+
+            <div class="left-panel">
+
+                <div class="cover-wrapper">
+
+                    <img id="cover"
+                         src=""
+                         alt="Portada">
+
+                    <div class="disc-center"></div>
+
+                </div>
+
+                <div class="song-info">
+
+                    <h1 id="title">
+                        Cargando...
+                    </h1>
+
+                    <h3 id="artist">
+                        Artista
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="right-panel">
+
+                <canvas id="visualizer"></canvas>
+
+            </div>
+
+        </div>
+
+        <div class="lyrics-container">
+
+            <h2 class="lyrics-title">
+                Letra
+            </h2>
+
+            <div class="karaoke">
+
+                <div id="prevLine"
+                     class="line prev"></div>
+
+                <div id="currentLine"
+                     class="line current"></div>
+
+                <div id="nextLine"
+                     class="line next"></div>
+
+            </div>
+
+        </div>
+
+        <div class="player-controls">
+
+            <audio id="audio"></audio>
+
+            <div class="music-controls">
+
+                <button id="playBtn">
+                    ▶
+                </button>
+
+                <span id="currentTime">
+                    0:00
+                </span>
+
+                <input
+                    type="range"
+                    id="progressBar"
+                    value="0"
+                    min="0"
+                    max="100"
+                >
+
+                <span id="duration">
+                    0:00
+                </span>
+
+            </div>
+
+            <audio id="audio"></audio>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

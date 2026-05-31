@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "titulo": "Rap para Ella",
+    "artista": "Bambiel",
+    "audio": "audios/Para Ella - Bambiel (Prod. Isu RmX).mp3",
+    "portada": "portadas/portada1.jpg",
+    "letra": "letras/para_ella.lrc"
+  }
+]
